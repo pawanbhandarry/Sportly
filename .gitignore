@@ -1,0 +1,19 @@
+# Binaries are distributed via GitHub Releases, never committed to git history
+*.apk
+*.apks
+*.aab
+*.ipa
+
+# Signing secrets (never upload to public repositories)
+*.jks
+*.keystore
+*.p12
+key.properties
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
