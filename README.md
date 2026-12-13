@@ -91,7 +91,7 @@ Always verify that your downloaded APK matches the official Sportly release sign
   ```
 - **Latest `app-release.apk` File SHA-256:**  
   ```text
-  612B8F1172E28103CF8FEBE6BD059D39B8DE2C208F01EE58DB17FAA54D832AB3
+  15A1E91E32329488A5A2F4D4B95FEFCA9C1658AC309AE6A5E5D895D86425E23D
   ```
 
 See **[CHANGELOG.md](CHANGELOG.md)** for release notes and build history.
