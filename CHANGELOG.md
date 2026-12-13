@@ -7,7 +7,7 @@ All notable binary APK releases published on [`pawanbhandarry/Sportly/releases`]
 - **In-App Version & Update Check:** Settings displays the installed APK version and lets users manually check for updates anytime.
 - **Home Live Favorite Teams Spotlight Polish:** Removed noisy bitrate and technical stream metadata (`Mbps` / feed clutter) from the Home live hero banner, displaying clean editorial headlines, channel broadcast names, and streamlined Play + Match Info controls.
 - **Ad Initialization & Reliability:** Serialized Start.io SDK initialization, enabled automatic cold-start retries on banner/interstitial loads, and removed in-app personalized-ad toggles (system Android Advertising settings remain supported).
-- **APK File (`app-release.apk`):**
+- **APK File (`Sportly_V_1.0.0.apk`):**
   - Size: `103,501,619` bytes (`98.7 MB`)
   - APK SHA-256: `15A1E91E32329488A5A2F4D4B95FEFCA9C1658AC309AE6A5E5D895D86425E23D`
   - Signer DN: `CN=Sportly, OU=Android, O=Sportly`
