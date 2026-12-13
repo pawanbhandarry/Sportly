@@ -96,7 +96,7 @@ Always verify that your downloaded APK matches the official Sportly release sign
 
 - **No Accounts / Zero Developer Tracking:** Sportly does not collect personal profiles, emails, or passwords. All preferences, favorites, watch history, and display names stay locally on your device.
 - **Respectful Frequency-Capped Ads:** To keep Sportly free, the release app uses the **Start.io SDK** with non-intrusive placements (a collapsible home footer banner, a Match Center card, and frequency-capped pre-stream transitions where your first watch is always ad-free).
-- **Personalized Ads Control:** You can opt out of personalized ads at any time inside the app at **Settings → Legal & Licenses → Personalized Ads**.
+- **Ad Tracking Control:** Users can reset or limit personalized ad tracking at any time in their device's **Android Settings → Privacy → Ads**.
 - Read the complete Start.io disclosure and data handling details in **[LEGAL.md](LEGAL.md)**.
 
 ---

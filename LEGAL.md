@@ -32,7 +32,7 @@ Sportly is an independent software project and is **not affiliated with, endorse
 Sportly requires **no account, login, or sign-up**. To keep the app free and fund development/maintenance costs, Sportly integrates the **Start.io SDK** for frequency-capped banners, pre-stream transitions, and optional rewarded support ads.
 - The developer personally collects none of your personal data.
 - Start.io may collect device and advertising identifiers (such as the Android Advertising ID) under its own privacy policy: [https://www.start.io/privacy-policy/](https://www.start.io/privacy-policy/).
-- You can toggle **Personalized Ads** on or off at any time in **Settings → Legal & Licenses → Personalized Ads** (as well as through Android system Advertising ID settings).
+- You can manage or limit ad personalization at any time through your device's Android system Advertising settings.
 
 ### Data Stored Locally on Your Device
 Your followed sports, followed leagues, favorite teams, saved matches, watch history, search history, consent preferences, and Watch Party display name are stored **locally on your device only**. Clearing app storage or uninstalling Sportly removes all local data.
