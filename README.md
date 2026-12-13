@@ -52,15 +52,9 @@ This repository serves as the **official public APK distribution hub** for **Spo
 
 ## 📸 Screenshots
 
-> Screenshots will be added to the [`screenshots/`](screenshots/) folder soon.
-
-<!--
-Uncomment and adjust filenames below after adding screenshots to screenshots/:
-
-| Home Feed | Sports & Leagues | Match Center | Player & Mini-Window | Watch Party |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="screenshots/01-home.png" width="180" /> | <img src="screenshots/02-sports.png" width="180" /> | <img src="screenshots/03-detail.png" width="180" /> | <img src="screenshots/04-player.png" width="180" /> | <img src="screenshots/05-watch-party.png" width="180" /> |
--->
+| Home Feed | Sports & Leagues | Match Center | Player & Mini-Window |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/01-home.png" width="200" /> | <img src="screenshots/02-sports.png" width="200" /> | <img src="screenshots/03-detail.png" width="200" /> | <img src="screenshots/04-player.png" width="200" /> |
 
 ---
 
