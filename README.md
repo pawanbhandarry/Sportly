@@ -85,10 +85,16 @@ Uncomment and adjust filenames below after adding screenshots to screenshots/:
 Always verify that your downloaded APK matches the official Sportly release signing certificate:
 
 - **Signer DN:** `CN=Sportly, OU=Android, O=Sportly`
-- **SHA-256 Fingerprint:**  
+- **Certificate SHA-256 Fingerprint:**  
   ```text
   b16d8492a5eca16d1ab236f00af197c4249f74e2a2111acde56d756a4c9ae949
   ```
+- **Latest `app-release.apk` File SHA-256:**  
+  ```text
+  612B8F1172E28103CF8FEBE6BD059D39B8DE2C208F01EE58DB17FAA54D832AB3
+  ```
+
+See **[CHANGELOG.md](CHANGELOG.md)** for release notes and build history.
 
 ---
 
