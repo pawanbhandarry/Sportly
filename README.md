@@ -42,7 +42,7 @@ This repository serves as the **official public APK distribution hub** for **Spo
 ## ✨ Features
 
 - **Focused 6-Sport Coverage** — Dedicated curation for **Football ⚽**, **Basketball 🏀**, **Cricket 🏏**, **Fight (UFC / Boxing / Wrestling) 🥊**, **Tennis 🎾**, and **Motor Sports (F1 / MotoGP) 🏎️**.
-- **Personalized Sports, Leagues & Favorite Teams** — Two-step onboarding lets you pick only the sports, leagues, and favorite teams you actually follow, keeping live fixtures for your teams front and center.
+- **Personalized 3-Step Setup & Dual Feed Sources** — Choose between **Nuvio Live Sports** (recommended default) and **Sports Streams**, then pick only the sports, leagues, and favorite teams you actually follow.
 - **Clean Match Center & Smart Stream Grouping** — Ranked quality feeds, deduplicated channel labels, saved favorites, and live-status filtering that automatically clears ended streams.
 - **Smooth `libmpv` Playback + Mini-Window / PiP** — Hardware-accelerated HLS playback with gesture brightness/volume, aspect/zoom toggle, lock mode, mini-player dock, and Android Picture-in-Picture support.
 - **End-to-End Encrypted Watch Party** — Host or join synchronized watch sessions with friends; room chat and playback state are encrypted with **AES-GCM 128** using a key stored only in the invite `#fragment`.
@@ -66,7 +66,7 @@ This repository serves as the **official public APK distribution hub** for **Spo
 
 ### Steps to Install
 1. Go to the **[Latest Release](https://github.com/pawanbhandarry/Sportly/releases/latest)** page and download the `.apk` file:
-   - `Sportly_V_1.0.1.apk` (universal APK compatible with all Android devices) — or if ABI-split builds are attached, pick `app-arm64-v8a-release.apk` for modern 64-bit phones.
+   - `Sportly_V_1.0.2.apk` (universal APK compatible with all Android devices) — or if ABI-split builds are attached, pick `app-arm64-v8a-release.apk` for modern 64-bit phones.
 2. Open the downloaded `.apk` on your Android device.
 3. If prompted, allow **Install unknown apps** for your browser or file manager.
 4. On first launch, review and accept the **Legal Disclaimer, Privacy Policy, and Terms of Use**.
@@ -83,9 +83,9 @@ Always verify that your downloaded APK matches the official Sportly release sign
   ```text
   b16d8492a5eca16d1ab236f00af197c4249f74e2a2111acde56d756a4c9ae949
   ```
-- **Latest `Sportly_V_1.0.1.apk` File SHA-256:**  
+- **Latest `Sportly_V_1.0.2.apk` File SHA-256:**  
   ```text
-  3DC4B79E0A6DDE5EFEF1F0D24801EAE015E177489C92C3A39AE7E52F25EA20D0
+  1F39DF5CF4C7FFD8B34D7F582C62BD7053FB7FAD4E7DAB51CE74B9D46187E4A0
   ```
 
 See **[CHANGELOG.md](CHANGELOG.md)** for release notes and build history.

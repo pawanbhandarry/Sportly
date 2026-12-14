@@ -2,6 +2,18 @@
 
 All notable binary APK releases published on [`pawanbhandarry/Sportly/releases`](https://github.com/pawanbhandarry/Sportly/releases) are documented here.
 
+## v1.0.2
+- **Nuvio Live Sports as Default Feed + Dual-Source Switching:** Made Nuvio Live Sports the default sports provider with live/upcoming genre filtering (eliminating 24/7 TV channel clutter), while keeping Sports Streams available anytime in **Settings → Sports Feed**.
+- **Redesigned 3-Step Onboarding:** Added Step 1 source selection featuring **Nuvio Live Sports (Recommended)** and **Sports Streams**, paired with a unified 3-step progress bar ahead of **Sports & Leagues** and **Favorite Teams**.
+- **Strict Canonical League Filtering:** Fixed Home **Up Next** league filtering so selecting leagues such as `Premier League`, `German Bundesliga`, or `Serie A` only shows matching fixtures without unrelated global or fallback leagues leaking in.
+- **Full Cross-Provider Parity:** Saved Favorites, Jump Back In items, league follows, Watch Party joins, Search sorting, and local kickoff countdowns now bridge cleanly when switching between providers.
+- **Settings Streamlining:** Removed the developer card from Settings for a cleaner production interface.
+- **APK File (`Sportly_V_1.0.2.apk`):**
+  - Size: `103,682,903` bytes (`98.9 MB`)
+  - APK SHA-256: `1F39DF5CF4C7FFD8B34D7F582C62BD7053FB7FAD4E7DAB51CE74B9D46187E4A0`
+  - Signer DN: `CN=Sportly, OU=Android, O=Sportly`
+  - Certificate SHA-256: `b16d8492a5eca16d1ab236f00af197c4249f74e2a2111acde56d756a4c9ae949`
+
 ## v1.0.1
 - **Home Initial Skeleton Loaders:** Replaced the initial spinner and avoided flashing stale cached Jump Back In / Live Now items with an animated skeleton placeholder until live feeds finish loading.
 - **Redesigned Watch Party UI:** Refreshed the Watch Party join sheet, player lounge, live room header, chat bubbles, and clipboard paste controls with clean consumer copy free of technical setup clutter.

@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.0.1",
-  "minVersion": "1.0.1",
-  "minBuild": 2,
+  "latestVersion": "1.0.2",
+  "minVersion": "1.0.2",
+  "minBuild": 3,
   "forceUpdate": true,
   "downloadUrl": "https://github.com/pawanbhandarry/Sportly/releases/latest",
-  "notes": "Added Home initial skeleton loaders and redesigned Watch Party UI without technical clutter."
+  "notes": "Nuvio Live Sports is now the default feed alongside Sports Streams, with redesigned 3-step onboarding, strict league filtering, and seamless cross-provider parity."
 }
