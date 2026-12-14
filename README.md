@@ -66,7 +66,7 @@ This repository serves as the **official public APK distribution hub** for **Spo
 
 ### Steps to Install
 1. Go to the **[Latest Release](https://github.com/pawanbhandarry/Sportly/releases/latest)** page and download the `.apk` file:
-   - `Sportly_V_1.0.2.apk` (universal APK compatible with all Android devices) — or if ABI-split builds are attached, pick `app-arm64-v8a-release.apk` for modern 64-bit phones.
+   - `Sportly_V_1.0.3.apk` (universal APK compatible with all Android devices) — or if ABI-split builds are attached, pick `app-arm64-v8a-release.apk` for modern 64-bit phones.
 2. Open the downloaded `.apk` on your Android device.
 3. If prompted, allow **Install unknown apps** for your browser or file manager.
 4. On first launch, review and accept the **Legal Disclaimer, Privacy Policy, and Terms of Use**.
@@ -83,9 +83,9 @@ Always verify that your downloaded APK matches the official Sportly release sign
   ```text
   b16d8492a5eca16d1ab236f00af197c4249f74e2a2111acde56d756a4c9ae949
   ```
-- **Latest `Sportly_V_1.0.2.apk` File SHA-256:**  
+- **Latest `Sportly_V_1.0.3.apk` File SHA-256:**  
   ```text
-  1F39DF5CF4C7FFD8B34D7F582C62BD7053FB7FAD4E7DAB51CE74B9D46187E4A0
+  6C73D0D3A1C672377DA77C97682842E321BB22990AA812E66404E377B95C0F22
   ```
 
 See **[CHANGELOG.md](CHANGELOG.md)** for release notes and build history.

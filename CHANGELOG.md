@@ -2,6 +2,16 @@
 
 All notable binary APK releases published on [`pawanbhandarry/Sportly/releases`](https://github.com/pawanbhandarry/Sportly/releases) are documented here.
 
+## v1.0.3
+- **Faster Live HLS Startup (`HlsBoostProxy` + `libmpv` Tuning):** Added an on-device loopback HLS booster that strips `#EXT-X-START` offsets to join straight at the live edge, reuses persistent HTTP/TLS keep-alive connections with browser headers, pipes `.ts` chunks immediately upon arrival, sequentially warms the next segment after each chunk completes, and configures fast 256 KB / 0.5s `libmpv` probing (`cache-pause-initial=no`).
+- **Pre-Flight Probe & Automatic Feed Failover:** Probes manifest availability before starting `libmpv` so busy (`upstream-capacity` / `5xx` / error-page) feeds skip instantly onto working backups, backed by a 10-second initial-frame stall watchdog.
+- **Health Score & Language Stream Ranking:** `StreamParser` now respects provider health scores and English language priority when ranking live streams.
+- **APK File (`Sportly_V_1.0.3.apk`):**
+  - Size: `103,895,895` bytes (`99.1 MB`)
+  - APK SHA-256: `6C73D0D3A1C672377DA77C97682842E321BB22990AA812E66404E377B95C0F22`
+  - Signer DN: `CN=Sportly, OU=Android, O=Sportly`
+  - Certificate SHA-256: `b16d8492a5eca16d1ab236f00af197c4249f74e2a2111acde56d756a4c9ae949`
+
 ## v1.0.2
 - **Nuvio Live Sports as Default Feed + Dual-Source Switching:** Made Nuvio Live Sports the default sports provider with live/upcoming genre filtering (eliminating 24/7 TV channel clutter), while keeping Sports Streams available anytime in **Settings → Sports Feed**.
 - **Redesigned 3-Step Onboarding:** Added Step 1 source selection featuring **Nuvio Live Sports (Recommended)** and **Sports Streams**, paired with a unified 3-step progress bar ahead of **Sports & Leagues** and **Favorite Teams**.

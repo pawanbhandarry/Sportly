@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.0.2",
-  "minVersion": "1.0.2",
-  "minBuild": 3,
+  "latestVersion": "1.0.3",
+  "minVersion": "1.0.3",
+  "minBuild": 4,
   "forceUpdate": true,
   "downloadUrl": "https://github.com/pawanbhandarry/Sportly/releases/latest",
-  "notes": "Nuvio Live Sports is now the default feed alongside Sports Streams, with redesigned 3-step onboarding, strict league filtering, and seamless cross-provider parity."
+  "notes": "Faster live HLS stream startup with persistent keep-alive playback, automatic busy-feed failover, and health/English stream ranking."
 }
